@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aayush Sharma | CSS</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(localStorage.getItem("portfolio-theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}</script>
+</head>
+<body>
+<div class="flex min-h-screen flex-col">
+<nav aria-label="Main" class="site-nav sticky top-0 z-50 border-b bg-background/85 backdrop-blur-md">
+<div class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5">
+<a class="flex items-center gap-2 font-bold" data-nav-item="true" href="index.html" data-discover="true">
+<span class="inline-flex size-8 items-center justify-center rounded-lg bg-(image:--gradient-brand) text-primary-foreground">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers size-4" aria-hidden="true">
+<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z">
+</path>
+<path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12">
+</path>
+<path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17">
+</path>
+</svg>
+</span>
+<span>Aayush<span class="text-primary">Sharma</span>
+</span>
+</a>
+<ul class="hidden items-center gap-1 lg:flex">
+<li data-nav-item="true">
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="index.html" data-discover="true">Home</a>
+</li>
+<li data-nav-item="true">
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="fullstack.html" data-discover="true">Full Stack</a>
+</li>
+<li data-nav-item="true">
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="html.html" data-discover="true">HTML</a>
+</li>
+<li data-nav-item="true">
+<a aria-current="page" class="nav-link block rounded-md px-3 py-2 text-sm transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary font-semibold text-primary" href="css.html" data-discover="true">CSS</a>
+</li>
+<li data-nav-item="true">
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="bootstrap.html" data-discover="true">Bootstrap</a>
+</li>
+<li data-nav-item="true">
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="js.html" data-discover="true">JavaScript</a>
+</li>
+</ul>
+<div class="flex items-center gap-2" data-nav-item="true">
+<button type="button" aria-label="Toggle dark and light theme" class="btn-fill inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors duration-300 [--btn-fill:var(--foreground)] hover:text-background">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon size-4" aria-hidden="true">
+<path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401">
+</path>
+</svg>
+<span>Dark</span>
+</button>
+<button type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation" class="inline-flex size-9 items-center justify-center rounded-md border lg:hidden">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu size-4" aria-hidden="true">
+<path d="M4 5h16">
+</path>
+<path d="M4 12h16">
+</path>
+<path d="M4 19h16">
+</path>
+</svg>
+</button>
+</div>
+</div>
+<div id="mobile-menu" class="grid transition-[grid-template-rows] duration-500 ease-out lg:hidden grid-rows-[0fr]">
+<ul class="overflow-hidden px-5 invisible">
+<li>
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="index.html" data-discover="true">Home</a>
+</li>
+<li>
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="fullstack.html" data-discover="true">Full Stack</a>
+</li>
+<li>
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="html.html" data-discover="true">HTML</a>
+</li>
+<li>
+<a aria-current="page" class="nav-link block rounded-md px-3 py-2 text-sm transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary font-semibold text-primary" href="css.html" data-discover="true">CSS</a>
+</li>
+<li>
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="bootstrap.html" data-discover="true">Bootstrap</a>
+</li>
+<li>
+<a class="nav-link block rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground data-[status=active]:font-semibold data-[status=active]:text-primary" href="js.html" data-discover="true">JavaScript</a>
+</li>
+<li class="h-3" aria-hidden="true">
+</li>
+</ul>
+</div>
+</nav>
+<main class="flex-1">
+<div style="--topic:var(--topic-css)">
+<header class="banner-glow relative overflow-hidden border-b">
+<div class="mx-auto w-full max-w-6xl px-5 relative py-16 lg:py-24">
+<nav aria-label="Breadcrumb" class="mb-4 text-sm text-muted-foreground" data-hero-item="true">
+<a class="text-primary hover:underline" href="index.html" data-discover="true">Home</a>
+<span class="mx-2">/</span>
+<span aria-current="page">CSS</span>
+</nav>
+<span class="mb-3 inline-block text-xs font-bold tracking-[0.2em] text-topic uppercase" data-hero-item="true">Explore</span>
+<h1 class="max-w-4xl text-4xl leading-[1.05] font-bold tracking-tight text-balance sm:text-6xl" data-split="chars" data-hero="true" data-delay="0.25">CSS (Cascading Style Sheets)</h1>
+<p class="mt-6 max-w-3xl text-lg text-muted-foreground sm:text-xl [&amp;_strong]:text-foreground" data-split="lines" data-hero="true" data-delay="0.7">CSS defines the visual presentation and layout of HTML documents—controlling colors, typography, spacing, alignment, responsive screen adaptation, and transitions.</p>
+</div>
+</header>
+<div class="mx-auto w-full max-w-6xl px-5 space-y-24 py-16 lg:py-24">
+<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger="true">
+<div class="group/tilt relative rounded-2xl border bg-card shadow-(--shadow-soft) will-change-transform p-6">
+<div aria-hidden="true" class="tilt-glare pointer-events-none absolute inset-0 rounded-[inherit] opacity-0 transition-opacity duration-500 group-hover/tilt:opacity-100">
+</div>
+<div class="relative h-full">
+<span class="mb-4 inline-flex size-12 items-center justify-center rounded-xl bg-topic/12 text-topic">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-funnel size-6" aria-hidden="true">
+<path d="M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z">
+</path>
+</svg>
+</span>
+<h2 class="mb-2 text-lg font-bold">Cascade &amp; Specificity</h2>
+<p class="prose-code text-sm leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground">When multiple rules match one element, CSS resolves conflicts using source order, <strong>specificity</strong> (Inline &gt; ID &gt; Class/Pseudo-class &gt; Element), and inheritance.</p>
+</div>
+</div>
+<div class="group/tilt relative rounded-2xl border bg-card shadow-(--shadow-soft) will-change-transform p-6">
+<div aria-hidden="true" class="tilt-glare pointer-events-none absolute inset-0 rounded-[inherit] opacity-0 transition-opacity duration-500 group-hover/tilt:opacity-100">
+</div>
+<div class="relative h-full">
+<span class="mb-4 inline-flex size-12 items-center justify-center rounded-xl bg-topic/12 text-topic">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-dashed size-6" aria-hidden="true">
+<path d="M5 3a2 2 0 0 0-2 2">
+</path>
+<path d="M19 3a2 2 0 0 1 2 2">
+</path>
+<path d="M21 19a2 2 0 0 1-2 2">
+</path>
+<path d="M5 21a2 2 0 0 1-2-2">
+</path>
+<path d="M9 3h1">
+</path>
+<path d="M9 21h1">
+</path>
+<path d="M14 3h1">
+</path>
+<path d="M14 21h1">
+</path>
+<path d="M3 9v1">
+</path>
+<path d="M21 9v1">
+</path>
+<path d="M3 14v1">
+</path>
+<path d="M21 14v1">
+</path>
+</svg>
+</span>
+<h2 class="mb-2 text-lg font-bold">The Box Model</h2>
+<p class="prose-code text-sm leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground">Every element is rendered as a box with four layers from inside out: <strong>Content</strong>, <strong>Padding</strong>, <strong>Border</strong>, and <strong>Margin</strong>. <code>box-sizing: border-box</code> keeps widths predictable.</p>
+</div>
+</div>
+<div class="group/tilt relative rounded-2xl border bg-card shadow-(--shadow-soft) will-change-transform p-6">
+<div aria-hidden="true" class="tilt-glare pointer-events-none absolute inset-0 rounded-[inherit] opacity-0 transition-opacity duration-500 group-hover/tilt:opacity-100">
+</div>
+<div class="relative h-full">
+<span class="mb-4 inline-flex size-12 items-center justify-center rounded-xl bg-topic/12 text-topic">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-grid size-6" aria-hidden="true">
+<rect width="7" height="7" x="3" y="3" rx="1">
+</rect>
+<rect width="7" height="7" x="14" y="3" rx="1">
+</rect>
+<rect width="7" height="7" x="14" y="14" rx="1">
+</rect>
+<rect width="7" height="7" x="3" y="14" rx="1">
+</rect>
+</svg>
+</span>
+<h2 class="mb-2 text-lg font-bold">Flexbox &amp; CSS Grid</h2>
+<p class="prose-code text-sm leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground">
+<strong>Flexbox</strong> handles 1-dimensional alignment along a row or column, while <strong>CSS Grid</strong> builds 2-dimensional layouts with explicit rows and columns.</p>
+</div>
+</div>
+<div class="group/tilt relative rounded-2xl border bg-card shadow-(--shadow-soft) will-change-transform p-6">
+<div aria-hidden="true" class="tilt-glare pointer-events-none absolute inset-0 rounded-[inherit] opacity-0 transition-opacity duration-500 group-hover/tilt:opacity-100">
+</div>
+<div class="relative h-full">
+<span class="mb-4 inline-flex size-12 items-center justify-center rounded-xl bg-topic/12 text-topic">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone size-6" aria-hidden="true">
+<rect width="14" height="20" x="5" y="2" rx="2" ry="2">
+</rect>
+<path d="M12 18h.01">
+</path>
+</svg>
+</span>
+<h2 class="mb-2 text-lg font-bold">Responsive &amp; Variables</h2>
+<p class="prose-code text-sm leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground">
+<strong>Media queries</strong> (<code>@media (min-width: 768px)</code>) adapt layouts across mobile, tablet, and desktop, while <strong>CSS Variables</strong> (<code>--brand-purple</code>) simplify theming.</p>
+</div>
+</div>
+</div>
+<section>
+<span class="mb-2 inline-block text-xs font-bold tracking-[0.2em] text-topic uppercase" data-reveal="true">Explained</span>
+<h2 class="max-w-3xl text-3xl font-bold tracking-tight text-balance sm:text-4xl" data-split="words">Which rule wins? Specificity</h2>
+<p class="prose-code mt-4 max-w-3xl leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground" data-reveal="true">The word cascading means several rules can apply to the same element at once. When they disagree, the browser follows a fixed order to pick the winner.</p>
+<div class="mt-8">
+<div class="grid items-start gap-6 lg:grid-cols-2">
+<div class="prose-code space-y-4 leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground" data-stagger="true">
+<div class="rounded-xl border-l-2 border-topic bg-topic/5 px-4 py-3 text-sm">
+<strong class="mb-0.5 block">Three rules, one paragraph</strong>The paragraph matches all three selectors, and each one sets a different colour. Only one colour can be shown.</div>
+<div class="rounded-xl border-l-2 border-topic bg-topic/5 px-4 py-3 text-sm">
+<strong class="mb-0.5 block">More specific beats less specific</strong>An ID targets exactly one element, a class targets a group, and an element selector targets every tag of that kind. The narrower the target, the stronger the rule, so <code>#welcome</code> wins.</div>
+<div class="rounded-xl border-l-2 border-topic bg-topic/5 px-4 py-3 text-sm">
+<strong class="mb-0.5 block">A tie goes to the later rule</strong>If two rules have the same specificity, the one written further down the stylesheet is used. That is why the order of your CSS matters.</div>
+</div>
+<div class="overflow-hidden rounded-2xl bg-code text-code-foreground shadow-(--shadow-soft)" data-clip="">
+<div class="flex items-center justify-between gap-3 border-b border-code-foreground/10 px-4 py-2.5">
+<span class="flex items-center gap-2 text-xs font-semibold">
+<span class="flex gap-1.5" aria-hidden="true">
+<i class="size-2.5 rounded-full bg-destructive">
+</i>
+<i class="size-2.5 rounded-full bg-topic-js">
+</i>
+<i class="size-2.5 rounded-full bg-success">
+</i>
+</span>specificity.css</span>
+<button type="button" class="inline-flex items-center gap-1 rounded-md border border-code-foreground/20 px-2 py-1 text-xs transition-colors hover:bg-code-foreground/10">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3" aria-hidden="true">
+<rect width="14" height="14" x="8" y="8" rx="2" ry="2">
+</rect>
+<path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2">
+</path>
+</svg>Copy</button>
+</div>
+<pre class="overflow-x-auto p-4 text-[0.82rem] leading-relaxed"><code>/* Element selector: lowest specificity */
+p { color: gray; }
+
+/* Class selector: beats the element rule */
+.intro { color: blue; }
+
+/* ID selector: beats the class rule */
+#welcome { color: purple; }
+
+&lt;p id=&quot;welcome&quot; class=&quot;intro&quot;&gt;Hello!&lt;/p&gt;
+&lt;!-- The text is purple --&gt;</code></pre>
+</div>
+</div>
+</div>
+</section>
+<section>
+<span class="mb-2 inline-block text-xs font-bold tracking-[0.2em] text-topic uppercase" data-reveal="true">Try it</span>
+<h2 class="max-w-3xl text-3xl font-bold tracking-tight text-balance sm:text-4xl" data-split="words">The box model and Flexbox, live</h2>
+<p class="prose-code mt-4 max-w-3xl leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground" data-reveal="true">Every element is a box. Padding is the space inside the border, margin is the space outside it. Flexbox then decides how a row of boxes shares the space of its container.</p>
+<div class="mt-8">
+<div class="grid gap-6 lg:grid-cols-2">
+<div class="rounded-2xl border bg-card shadow-(--shadow-soft)" data-reveal="true">
+<div class="flex flex-wrap items-center justify-between gap-3 border-b px-6 py-4">
+<div>
+<h3 class="text-lg font-bold">Interactive Box Model Lab</h3>
+<p class="prose-code text-sm text-muted-foreground">Drag the sliders and watch each layer of the box grow.</p>
+</div>
+</div>
+<div class="p-6">
+<div class="mb-4 grid grid-cols-3 gap-4">
+<div>
+<label for="boxPadding" class="mb-1 block text-sm font-semibold">Padding: 16px</label>
+<input id="boxPadding" type="range" min="4" max="36" class="w-full accent-(--topic)" value="16"/>
+</div>
+<div>
+<label for="boxBorder" class="mb-1 block text-sm font-semibold">Border: 4px</label>
+<input id="boxBorder" type="range" min="1" max="12" class="w-full accent-(--topic)" value="4"/>
+</div>
+<div>
+<label for="boxMargin" class="mb-1 block text-sm font-semibold">Margin: 16px</label>
+<input id="boxMargin" type="range" min="4" max="36" class="w-full accent-(--topic)" value="16"/>
+</div>
+</div>
+<div class="mb-4 flex min-h-[190px] items-center justify-center rounded-xl border border-dashed border-topic-js/70 bg-topic-js/10 p-3">
+<div class="rounded-md bg-topic-js/25">
+<div class="rounded-md border-solid border-brand-cyan bg-brand-cyan/20 transition-all duration-150" style="padding:16px;border-width:4px;margin:16px">
+<span class="inline-block rounded border bg-background px-4 py-2 text-sm font-semibold">Content Box</span>
+</div>
+</div>
+</div>
+<div class="overflow-hidden rounded-2xl bg-code text-code-foreground shadow-(--shadow-soft)">
+<pre class="overflow-x-auto p-4 text-[0.82rem] leading-relaxed"><code>.card-box {
+  padding: 16px;
+  border: 4px solid #0dcaf0;
+  margin: 16px;
+  box-sizing: border-box;
+}</code></pre>
+</div>
+</div>
+</div>
+<div class="rounded-2xl border bg-card shadow-(--shadow-soft)" data-reveal="true">
+<div class="flex flex-wrap items-center justify-between gap-3 border-b px-6 py-4">
+<div>
+<h3 class="text-lg font-bold">Interactive Flexbox Playground</h3>
+<p class="prose-code text-sm text-muted-foreground">Change how the three items line up inside their container.</p>
+</div>
+</div>
+<div class="p-6">
+<div class="mb-4 grid gap-4 sm:grid-cols-2">
+<div>
+<label for="flexJustify" class="mb-1 block text-sm font-semibold">justify-content (Main Axis)</label>
+<select id="flexJustify" class="w-full rounded-lg border bg-background px-3 py-2 text-sm">
+<option>flex-start</option>
+<option selected="">center</option>
+<option>flex-end</option>
+<option>space-between</option>
+<option>space-around</option>
+</select>
+</div>
+<div>
+<label for="flexAlign" class="mb-1 block text-sm font-semibold">align-items (Cross Axis)</label>
+<select id="flexAlign" class="w-full rounded-lg border bg-background px-3 py-2 text-sm">
+<option>stretch</option>
+<option>flex-start</option>
+<option selected="">center</option>
+<option>flex-end</option>
+</select>
+</div>
+</div>
+<div class="mb-4 flex min-h-[190px] gap-3 rounded-xl border border-dashed bg-muted p-3" style="justify-content:center;align-items:center">
+<div class="rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold whitespace-nowrap text-primary-foreground">Item 1</div>
+<div class="rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold whitespace-nowrap text-primary-foreground">Item 2</div>
+<div class="rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold whitespace-nowrap text-primary-foreground">Item 3</div>
+</div>
+<div class="overflow-hidden rounded-2xl bg-code text-code-foreground shadow-(--shadow-soft)">
+<pre class="overflow-x-auto p-4 text-[0.82rem] leading-relaxed"><code>.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}</code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section>
+<span class="mb-2 inline-block text-xs font-bold tracking-[0.2em] text-topic uppercase" data-reveal="true">Explained</span>
+<h2 class="max-w-3xl text-3xl font-bold tracking-tight text-balance sm:text-4xl" data-split="words">One stylesheet for every screen</h2>
+<p class="prose-code mt-4 max-w-3xl leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground" data-reveal="true">Responsive design starts with the smallest screen and adds layout as space becomes available. Variables keep repeated values, such as brand colours, in one place.</p>
+<div class="mt-8">
+<div class="grid items-start gap-6 lg:grid-cols-2">
+<div class="prose-code space-y-4 leading-relaxed text-muted-foreground [&amp;_strong]:text-foreground" data-stagger="true">
+<div class="rounded-xl border-l-2 border-topic bg-topic/5 px-4 py-3 text-sm">
+<strong class="mb-0.5 block">:root variables</strong>
+<code>--brand-purple</code> is defined once and reused with <code>var()</code>. Changing the value at the top updates every place that uses it.</div>
+<div class="rounded-xl border-l-2 border-topic bg-topic/5 px-4 py-3 text-sm">
+<strong class="mb-0.5 block">Mobile first</strong>The base rule gives <code>.cards</code> a single column. This is what phones use, because no media query is needed to reach it.</div>
+<div class="rounded-xl border-l-2 border-topic bg-topic/5 px-4 py-3 text-sm">
+<strong class="mb-0.5 block">@media adds, it does not replace</strong>Once the screen is at least 768px wide, the media query overrides only the column count. The gap and every other rule stay the same.</div>
+</div>
+<div class="overflow-hidden rounded-2xl bg-code text-code-foreground shadow-(--shadow-soft)" data-clip="">
+<div class="flex items-center justify-between gap-3 border-b border-code-foreground/10 px-4 py-2.5">
+<span class="flex items-center gap-2 text-xs font-semibold">
+<span class="flex gap-1.5" aria-hidden="true">
+<i class="size-2.5 rounded-full bg-destructive">
+</i>
+<i class="size-2.5 rounded-full bg-topic-js">
+</i>
+<i class="size-2.5 rounded-full bg-success">
+</i>
+</span>responsive.css</span>
+<button type="button" class="inline-flex items-center gap-1 rounded-md border border-code-foreground/20 px-2 py-1 text-xs transition-colors hover:bg-code-foreground/10">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-copy size-3" aria-hidden="true">
+<rect width="14" height="14" x="8" y="8" rx="2" ry="2">
+</rect>
+<path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2">
+</path>
+</svg>Copy</button>
+</div>
+<pre class="overflow-x-auto p-4 text-[0.82rem] leading-relaxed"><code>:root {
+  --brand-purple: #6f42c1;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;      /* phones: one column */
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr); /* tablets and up */
+  }
+}
+
+.card-title {
+  color: var(--brand-purple);
+}</code></pre>
+</div>
+</div>
+</div>
+</section>
+<nav aria-label="Topic pages" class="flex flex-wrap items-center justify-between gap-4 border-t pt-8">
+<span class="inline-block will-change-transform">
+<a class="btn-fill inline-flex items-center gap-2 rounded-full border border-foreground/20 px-6 py-3 text-sm font-semibold transition-colors duration-300 [--btn-fill:var(--foreground)] hover:text-background" href="html.html" data-discover="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left size-4" aria-hidden="true">
+<path d="m12 19-7-7 7-7">
+</path>
+<path d="M19 12H5">
+</path>
+</svg>Previous: HTML</a>
+</span>
+<span class="inline-block will-change-transform">
+<a class="btn-fill inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-(--shadow-glow) transition-shadow duration-300" href="bootstrap.html" data-discover="true">Next: Bootstrap<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-4" aria-hidden="true">
+<path d="M5 12h14">
+</path>
+<path d="m12 5 7 7-7 7">
+</path>
+</svg>
+</a>
+</span>
+</nav>
+</div>
+</div>
+</main>
+<footer class="border-t py-8">
+<div class="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-4 px-5 text-sm text-muted-foreground">
+<span>
+<strong class="text-foreground">Aayush Sharma</strong> — Full Stack Development Portfolio</span>
+<div class="flex flex-wrap gap-1">
+<a class="nav-link px-3 py-1 transition-colors hover:text-foreground" href="fullstack.html" data-discover="true">Full Stack</a>
+<a class="nav-link px-3 py-1 transition-colors hover:text-foreground" href="html.html" data-discover="true">HTML</a>
+<a class="nav-link px-3 py-1 transition-colors hover:text-foreground" href="css.html" data-discover="true">CSS</a>
+<a class="nav-link px-3 py-1 transition-colors hover:text-foreground" href="bootstrap.html" data-discover="true">Bootstrap</a>
+<a class="nav-link px-3 py-1 transition-colors hover:text-foreground" href="js.html" data-discover="true">JavaScript</a>
+</div>
+</div>
+</footer>
+</div>
+<script src="assets/bootstrap.bundle.min.js"></script>
+<script src="assets/script.js"></script>
+</body>
+</html>
